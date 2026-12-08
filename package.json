@@ -1,0 +1,8 @@
+{
+  "name": "spiderman-v4-wallpaper",
+  "private": true,
+  "version": "4.0.0",
+  "description": "Spider-Man living wallpaper for Lively (build tooling only; the wallpaper itself needs no install).",
+  "scripts": { "build": "node tools/build.mjs" },
+  "devDependencies": { "esbuild": "^0.25.0", "three": "0.160.0" }
+}
